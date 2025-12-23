@@ -1,0 +1,231 @@
+   * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #fff;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 80px;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 22px;
+            color: #233348;
+        }
+
+        nav a {
+            margin-left: 30px;
+            text-decoration: none;
+            color: #7D7987;
+            font-size: 16px;
+        }
+
+        nav a:first-child {
+            color: #000;
+            font-weight: bold;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px;
+        }
+
+        .hero-text {
+            width: 45%;
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            color: #000;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            color: #7D7987;
+            font-size: 18px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            background: #458FF6;
+            color: #fff;
+            padding: 15px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 16px;
+            display: inline-block;
+        }
+
+        .hero-img {
+            width: 45%;
+        }
+
+        .hero-img img {
+            width: 100%;
+        }
+
+        @media (max-width: 900px) {
+            header, .hero {
+                padding: 30px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-text, .hero-img {
+                width: 100%;
+            }
+
+            .hero-text h1 {
+                font-size: 36px;
+            }
+        }
+.title {
+    text-align: center;
+}
+.peek{
+    text-align: center;
+}
+body{
+    padding: 50px;
+margin-bottom: 50px;
+}
+.grandparent{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.parent{
+     width: 340px;
+    height: 340px;
+    background-color: rgb(190, 186, 186);
+    border-radius: 20px;
+    padding: 20px;
+}
+.parent img{
+    width: 140px;
+    height: 140px;
+}
+.abu{
+    background-color: rgb(19, 50, 190);
+}
+.pekko{
+    border: 2px solid rgba(38, 79, 190, 0.849);
+    border-radius: 45px;
+    margin: 24px;
+    padding: 24px;
+    color: black;
+    display: flex;
+    
+}
+.bounty{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.maktab{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.paco {
+  max-width: 400px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.uzbek {
+  padding: 12px 28px;
+  border: 1px solid rgb(55, 118, 254);
+  background: transparent;
+  color: rgb(65, 128, 254);
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.learn-more:hover {
+  background: rgb(70, 70, 240);
+  color: white;
+}
+.bounty{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.maktab{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.paco {
+  max-width: 400px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.uzbek {
+  padding: 12px 28px;
+  border: 1px solid rgb(55, 118, 254);
+  background: transparent;
+  color: rgb(65, 128, 254);
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.learn-more:hover {
+  background: rgb(70, 70, 240);
+  color: white;
+}
+.chex_box img{
+    height: 240px;
+    width: 374px;
+    border-radius: 20px;
+}
+.mini-box{
+    display: flex;
+    justify-content: space-around;
+        gap: 20px;
+    
+}
+.chex_box{
+    width: 380px;
+    
+}
+.bigbox{
+        box-shadow:0px 10px 20px;
+        border: 20px;
+
+}
+.Checkeut{
+    text-align: center;
+    gap: 120px;
+
+}
